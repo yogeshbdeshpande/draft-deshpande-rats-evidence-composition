@@ -3,7 +3,7 @@ title: "Composition of Evidence for Composite Attesters"
 abbrev: "Evidence for Composite Attesters"
 category: info
 
-docname: draft-deshpande-rats-evidence-composition-latest
+docname: draft-djt-rats-evidence-composition-latest
 submissiontype: IETF  # also: "independent", "editorial", "IAB", or "IRTF"
 number:
 date:
@@ -28,8 +28,8 @@ author:
     fullname: Yogesh Deshpande
     organization: Arm
     email: Yogesh.Deshpande@arm.com
- 
- -  fullname: Jag Raman
+ -
+    fullname: Jag Raman
     organization: Oracle
     email: Jag.Raman@oracle.com
 
