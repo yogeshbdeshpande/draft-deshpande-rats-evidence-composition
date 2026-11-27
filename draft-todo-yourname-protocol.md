@@ -28,8 +28,8 @@ author:
     fullname: Yogesh Deshpande
     organization: Arm
     email: Yogesh.Deshpande@arm.com
- -
-    fullname: Jag Raman
+ 
+ -  fullname: Jag Raman
     organization: Oracle
     email: Jag.Raman@oracle.com
 
