@@ -56,6 +56,7 @@ entity:
 This document specifies a mechanism for composing Evidence originating from individual components of a Composite Attester into Composite Evidence. 
 It defines the structure, composition rules, and binding requirements to facilitate interoperable generation and appraisal of Composite Evidence within the Remote ATtestation procedureS (RATS) architecture.
 
+--- middle
 
 # Introduction {#intro}
 
