@@ -2,35 +2,28 @@
 
 
 
-WG Working Group                                            Y. Deshpande
+Remote ATtestation ProcedureS                               Y. Deshpande
 Internet-Draft                                                       Arm
-Intended status: Informational                                  J. Raman
-Expires: 31 May 2027                                              Oracle
-                                                        27 November 2026
+Intended status: Standards Track                                J. Raman
+Expires: 4 June 2027                                              Oracle
+                                                              T. Fossati
+                                                                  NVIDIA
+                                                              I. C. Wang
+                                                                  Oracle
+                                                         1 December 2026
 
 
             Composition of Evidence for Composite Attesters
-               draft-djt-rats-evidence-composition-latest
+              draft-drfw-rats-evidence-composition-latest
 
 Abstract
 
-   TODO Abstract
-
-About This Document
-
-   This note is to be removed before publishing as an RFC.
-
-   The latest revision of this draft can be found at
-   https://example.com/LATEST.  Status information for this document may
-   be found at https://datatracker.ietf.org/doc/draft-djt-rats-evidence-
-   composition/.
-
-   Discussion of this document takes place on the WG Working Group
-   mailing list (mailto:WG@example.com), which is archived at
-   https://example.com/WG.
-
-   Source for this draft and an issue tracker can be found at
-   https://github.com/USER/REPO.
+   This document specifies a mechanism for composing Evidence
+   originating from individual components of a Composite Attester into
+   Composite Evidence.  It defines the structure, composition rules, and
+   binding requirements to facilitate interoperable generation and
+   appraisal of Composite Evidence within the Remote ATtestation
+   procedureS (RATS) architecture.
 
 Status of This Memo
 
@@ -47,7 +40,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 31 May 2027.
+   This Internet-Draft will expire on 4 June 2027.
 
 Copyright Notice
 
@@ -74,8 +67,6 @@ Table of Contents
    Authors' Addresses
 
 1.  Introduction
-
-   TODO Introduction
 
 2.  Conventions and Definitions
 
@@ -117,4 +108,13 @@ Authors' Addresses
 
    Jag Raman
    Oracle
-   Email: Jag.Raman@oracle.com
+
+
+   Thomas Fossati
+   NVIDIA
+   Email: Thomas.Fossati@nvidia.com
+
+
+   Ian Chin Wang
+   Oracle
+   Email: Ian.Chin.Wang@oracle.com
