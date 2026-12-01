@@ -1,0 +1,3 @@
+# Automatically generated CODEOWNERS
+# Regenerate with `make update-codeowners`
+draft-drfw-rats-evidence-composition.md Yogesh.Deshpande@arm.com Thomas.Fossati@nvidia.com Ian.Chin.Wang@oracle.com
