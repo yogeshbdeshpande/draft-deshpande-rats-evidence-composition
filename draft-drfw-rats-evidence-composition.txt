@@ -25,6 +25,18 @@ Abstract
    appraisal of Composite Evidence within the Remote ATtestation
    procedureS (RATS) architecture.
 
+Discussion Venues
+
+   This note is to be removed before publishing as an RFC.
+
+   Discussion of this document takes place on the Remote ATtestation
+   ProcedureS Working Group mailing list (rats@ietf.org), which is
+   archived at https://mailarchive.ietf.org/arch/browse/rats/.
+
+   Source for this draft and an issue tracker can be found at
+   https://github.com/yogeshbdeshpande/draft-drfw-rats-evidence-
+   composition.
+
 Status of This Memo
 
    This Internet-Draft is submitted in full conformance with the
