@@ -30,7 +30,7 @@ author:
  -
     fullname: Jag Raman
     organization: Oracle
-    email: 
+    email:
 
  -
     fullname: Thomas Fossati
@@ -42,7 +42,7 @@ author:
     organization: Oracle
     email: Ian.Chin.Wang@oracle.com
 
-        
+
 
 normative:
 
@@ -53,7 +53,7 @@ entity:
 
 --- abstract
 
-This document specifies a mechanism for composing Evidence originating from individual components of a Composite Attester into Composite Evidence. 
+This document specifies a mechanism for composing Evidence originating from individual components of a Composite Attester into Composite Evidence.
 It defines the structure, composition rules, and binding requirements to facilitate interoperable generation and appraisal of Composite Evidence within the Remote ATtestation procedureS (RATS) architecture.
 
 --- middle
