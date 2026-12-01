@@ -1,0 +1,21 @@
+;;;;;;;;;;;;;;;;;;;;
+;; CMW collection ;;
+;;;;;;;;;;;;;;;;;;;;
+
+composite-evidence-collection = {
+  "__cmwc_t" => Composite-Attester-CMWCT
+  "__la" => [
+    LA-CLAIMS-MEDIA-TYPE,
+    bytes .cbor la-claims
+  ]
+  + text => cmw.cbor-record
+}
+
+;# import cmw
+
+cmw.cbor-record = [
+  type: cmw.coap-content-format-type / cmw.media-type
+  value: bytes
+  ? ind: uint .bits cmw.cm-type
+]
+
